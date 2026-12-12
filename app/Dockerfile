@@ -1,0 +1,3 @@
+FROM getmeili/meilisearch:v1.12
+ENV MEILI_HTTP_ADDR=0.0.0.0:7700 MEILI_ENV=production MEILI_NO_ANALYTICS=true
+EXPOSE 7700
